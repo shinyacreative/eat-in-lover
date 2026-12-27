@@ -1,8 +1,9 @@
-# ライセンス・利用について
+# 利用について
 
 本作品『イートインの恋人』の原作本文、あらすじ、および文章によるキャラクター設定は、CC0 1.0 Universalで公開しています。
 
 商用・非商用を問わず、自由にご利用いただけます。
+
 - 複製・転載・再配布
 - 改変・翻訳
 - マンガ化・映像化・ゲーム化
@@ -13,16 +14,20 @@
 いずれも事前の許可、利用報告、クレジット表記は不要です。二次創作物のライセンスも自由に設定していただけます。
 
 ただし、以下はCC0の適用対象外です。
+
 - 原作者が制作・公開した既存のキャラクター画像
 - 原作者が過去に発表したマンガ作品
 - その他、第三者が権利を有する素材
+
 本作品は無保証で提供します。
 
-ライセンスの詳細：CC0 1.0 Universal
+# ライセンス
+
+CC0 1.0 Universal
 
 # 公開経緯
 
-2026年3月から原作を制作していましたが、諸事情によりマンガ化を断念。
+2026年3月からマンガ原作を制作していましたが、諸事情によりマンガ化を断念。
 原作を自由に活用してもらうために公開しました。
 
 # 作品の状態
@@ -45,9 +50,11 @@ story-update.mdはstory.mdの直しかけです。
 
 過去作品「転校生は一人暮らし」「住み込みバイト、始めます！」の続編にあたりますが、前作を読んでいなくても利用できます。
 
-原作者：Shinya
+# 原作者
 
-[https://shinya-creative.com]
-[https://note.com/shinya_blogger]
-[https://x.com/shinya_creative]
+Shinya
+
+- [https://shinya-creative.com](https://shinya-creative.com)
+- [https://note.com/shinya_blogger](https://note.com/shinya_blogger)
+- [https://x.com/shinya_creative](https://x.com/shinya_creative)
 
